@@ -1,9 +1,9 @@
 # Contributing to Awesome Claude Code
 
-Please take a moment to read through this docoument if you plan to submit something for recommendation.
+Please take a moment to read through this document if you plan to submit something for recommendation.
 
 > [!WARNING]
-> Due to aggressive spamming of the repository's recommendation system, strict measures are in place to ensure that submissions are made accoring to the requirements stated in this document. The penalties are harsh, but compliance is very easy, and any well-meaning user who reads this document is unlikely to be affected. In additiion, please note that a temporary ban is also in place for any submissions relating to OpenClaw. I hope that these incidents were the result of a few irresponsible users, and not reflective of the OpenClaw community as a whole, and I'm sure this will be removed in the near future, but it is deemed necessary as a palliative measure. See [here](COOLDOWN.md) for list of rules.
+> Due to aggressive spamming of the repository's recommendation system, strict measures are in place to ensure that submissions are made according to the requirements stated in this document. The penalties are harsh, but compliance is very easy, and any well-meaning user who reads this document is unlikely to be affected. In addition, please note that a temporary ban is also in place for any submissions relating to OpenClaw. I hope that these incidents were the result of a few irresponsible users, and not reflective of the OpenClaw community as a whole, and I'm sure this will be removed in the near future, but it is deemed necessary as a palliative measure. See [here](COOLDOWN.md) for the list of rules.
 
 - I am very grateful to receive recommendations from the visitors to this list. But be aware that there is no formal submission/review process at the moment. My responsibility is to share links to awesome things. One way I find out about awesome things is via the repo's issues, and I'm very grateful to everyone who shares their amazing work. But it's not the only way, and creating an issue does not represent any sort of contract.
 - Bear in mind that the point of an Awesome List is to be *selective* - I cannot recommend every single resource that is submitted.
@@ -101,7 +101,7 @@ If your resource is on GitHub, our automated system will create a friendly notif
 
 ## Technical Details
 
-For more information about how the repository works, including the automated systems, validation processes, the "multi-list design and technical architecture, see the documents in `docs/` - in particular `README_GENERATION`.
+For more information about how the repository works, including the automated systems, validation processes, and the multi-list design and technical architecture, see the documents in `docs/` - in particular [`README-GENERATION.md`](./README-GENERATION.md).
 
 ---
 
